@@ -1,0 +1,28 @@
+{
+  "games": [
+    {
+      "id": "dreamcore",
+      "name": "Dreamcore",
+      "exe": "Dreamcore.exe",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "url": "https://github.com/TON-PSEUDO/occulte-launcher-data/releases/download/dreamcore-1.0.0/Dreamcore-1.0.0.zip",
+          "sha256": "LE_HASH_ICI"
+        }
+      ]
+    },
+    {
+      "id": "vinnificator",
+      "name": "Vinnificator (test)",
+      "exe": "Vinnificator.exe",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "url": "https://github.com/TON-PSEUDO/occulte-launcher-data/releases/download/vinnificator-0.1.0/Vinnificator-0.1.0.zip",
+          "sha256": "LE_HASH_ICI"
+        }
+      ]
+    }
+  ]
+}
