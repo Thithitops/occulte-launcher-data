@@ -1,4 +1,5 @@
 {
+  "server": "https://www.thithitops.pythonanywhere.com"
   "games": [
     {
       "id": "dreamcore",
