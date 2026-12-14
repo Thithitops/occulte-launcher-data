@@ -3,7 +3,7 @@
   "games": [
     {
       "id": "dreamcore",
-      "price": "0,99 €"
+      "price": "0,99 €",
       "name": "Dreamcore",
       "exe": "Dreamcore.exe",
       "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-0.9.0/Dreamcore.mp4",
@@ -17,7 +17,7 @@
     },
     {
       "id": "occulte",
-      "price": "7,99 €"
+      "price": "7,99 €",
       "name": "Occulte",
       "exe": "Occulte.exe",
       "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.6.0/Occulte.mp4",
