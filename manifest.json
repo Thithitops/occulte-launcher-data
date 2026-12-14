@@ -4,22 +4,24 @@
       "id": "dreamcore",
       "name": "Dreamcore",
       "exe": "Dreamcore.exe",
+      "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-1.0.0/Dreamcore.mp4",
       "versions": [
         {
           "version": "1.0.0",
-          "url": "https://github.com/TON-PSEUDO/occulte-launcher-data/releases/download/dreamcore-1.0.0/Dreamcore-1.0.0.zip",
+          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-1.0.0/Dreamcore-1.0.0.zip",
           "sha256": "LE_HASH_ICI"
         }
       ]
     },
     {
-      "id": "vinnificator",
-      "name": "Vinnificator (test)",
-      "exe": "Vinnificator.exe",
+      "id": "occulte",
+      "name": "Occulte (test)",
+      "exe": "Occulte.exe",
+      "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.1.0/Occulte.mp4",
       "versions": [
         {
           "version": "0.1.0",
-          "url": "https://github.com/TON-PSEUDO/occulte-launcher-data/releases/download/vinnificator-0.1.0/Vinnificator-0.1.0.zip",
+          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.1.0/Occulte-0.1.0.zip",
           "sha256": "LE_HASH_ICI"
         }
       ]
