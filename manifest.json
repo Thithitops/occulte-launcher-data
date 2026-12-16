@@ -3,9 +3,9 @@
   "launcher": {
   "version": "1.1.1",
   "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.1/Occulte-Setup.exe",
-  "sha256": "LE_HASH_ICI",
+  "sha256": "ddd72f659a57cb4b7e6d527fffc0743a56e3387adc6656d07e35f5359f06928f",
   "notes": [
-    { "version": "1.1.1", "date": "2026-12-16", "changes": ["mise à jours obligatoir détéctable, onglet de téléchargement intégré et moins de bug"] },
+    { "version": "1.1.1", "date": "https://github.com/Thithitops/occulte-launcher-data/edit/main/manifest.json2026-12-16", "changes": ["mise à jours obligatoir détéctable, onglet de téléchargement intégré et moins de bug"] },
     { "version": "1.1.0", "date": "2026-12-16", "changes": ["Comptes Occulte, profil, titres, badges et déco", "Amis, recherche et signalements"] }
   ]
 },
