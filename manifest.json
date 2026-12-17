@@ -27,21 +27,29 @@
     {
       "id": "occulte",
       "price": "7,99 €",
-      "name": "Occulte",
+      "name": "Occulte (ComingSoon)",
       "exe": "Occulte.exe",
       "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.6.0/Occulte.mp4",
       "versions": [
         {
-          "version": "0.6.0",
-          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.6.0/Occulte-0.6.0.zip",
-          "sha256": "LE_HASH_ICI"
-        },
-                {
-          "version": "0.7.0",
-          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.7.0/Occulte-0.7.0.zip",
+          "version": "0.0.0",
+          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.0.0/Occulte-0.0.0.zip",
           "sha256": "LE_HASH_ICI"
         }
       ]
-    }
+    },
+    {
+      "id": "OcculteBetaTest",
+      "name": "Occulte (BetaTest)",
+      "exe": "Occulte.exe",
+      "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.6.0/Occulte.mp4",
+      "versions": [
+        {
+          "version": "0.2.0",
+          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/OcculteBT-0.4.0/OcculteBT-0.4.0.zip",
+          "sha256": "LE_HASH_ICI"
+        }
+      ]
+    },
   ]
 }
