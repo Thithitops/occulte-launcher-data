@@ -18,34 +18,21 @@
       "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-0.9.0/Dreamcore.mp4",
       "versions": [
         {
-          "version": "0.9.0",
+          "version": "no vertion",
           "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-0.9.0/Dreamcore-0.9.0.zip",
           "sha256": "LE_HASH_ICI"
         }
       ]
     },
     {
-      "id": "occulte",
-      "price": "7,99 €",
-      "name": "Occulte (ComingSoon)",
-      "exe": "Occulte.exe",
-      "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.6.0/Occulte.mp4",
-      "versions": [
-        {
-          "version": "0.0.0",
-          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.0.0/Occulte-0.0.0.zip",
-          "sha256": "LE_HASH_ICI"
-        }
-      ]
-    },
-    {
       "id": "OcculteBetaTest",
+      "price": "2,99 €",
       "name": "Occulte (BetaTest)",
       "exe": "Occulte.exe",
       "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/occulte-0.6.0/Occulte.mp4",
       "versions": [
         {
-          "version": "0.2.0",
+          "version": "0.4.0",
           "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/OcculteBT-0.4.0/OcculteBT.zip",
           "sha256": "LE_HASH_ICI"
         }
