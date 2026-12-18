@@ -5,22 +5,21 @@
   "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.1_1/Occulte-Setup.exe",
   "sha256": "70645ba2e66dde547769a4c5a4880683f2b7f7fee27b3b203233c86ddfcde3af",
   "notes": [
-    { "version": "1.1.1 #1", "date": "2026-12-18", "changes": ["nouveau cosmétique", "nouvelle icon"] },
+    { "version": "1.1.1 #1", "date": "2026-12-18", "changes": ["nouveau cosmétique", "nouveaux icones"] },
     { "version": "1.1.1", "date": "2026-12-16", "changes": ["mise à jours obligatoir détéctable", "onglet de téléchargement intégré", "moins de bug"] },
     { "version": "1.1.0", "date": "2026-12-16", "changes": ["Comptes Occulte, profil, titres, badges et déco", "Amis, recherche et signalements"] }
   ]
 },
   "games": [
     {
-      "id": "dreamcore",
-      "price": "0,99 €",
-      "name": "Dreamcore",
-      "exe": "Dreamcore.exe",
-      "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-0.9.0/Dreamcore.mp4",
+      "id": "Game Comming Soon",
+      "name": "Game Comming Soon",
+      "exe": "GameCommingSoon.exe",
+      "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/CommingSoon/CommingSoon.mp4",
       "versions": [
         {
-          "version": "nothing",
-          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/dreamcore-0.9.0/Dreamcore-0.9.0.zip",
+          "version": "CommingSoon",
+          "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/CommingSoon/CommingSoon.zip",
           "sha256": "LE_HASH_ICI"
         }
       ]
