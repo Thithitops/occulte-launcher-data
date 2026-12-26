@@ -1,21 +1,67 @@
-{
+
   "server": "https://thithitops.pythonanywhere.com/",
   "launcher": {
-  "version": "1.1.1 #2",
-  "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.1_2/Occulte-Setup.exe",
-  "sha256": "4dbe8defcd22889b456ec82b81e5b630a2e0c3b39fa887bf113151ebab3b494e",
-  "notes": [
-    { "version": "1.1.1 #2", "date": "2026-12-22", "changes": ["nouveau cosmétique", "nouveaux icones", "prochainement : skin d'arme in-game"] },
-    { "version": "1.1.1 #1", "date": "2026-12-18", "changes": ["nouveau cosmétique", "nouveaux icones"] },
-    { "version": "1.1.1", "date": "2026-12-16", "changes": ["mise à jours obligatoir détéctable", "onglet de téléchargement intégré", "moins de bug"] },
-    { "version": "1.1.0", "date": "2026-12-16", "changes": ["Comptes Occulte, profil, titres, badges et déco", "Amis, recherche et signalements"] }
-  ]
-},
-  "packs": [{ "id": "ange_demon", "name": "Ange et démon", "price": "2,50 €" }],
+    "version": "1.1.2",
+    "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.2/Occulte-Setup.exe",
+    "sha256": "89ebcf37d5fc032071ba15586c578235b1f617933ee6086e844b2d54beb181cd",
+    "notes": [
+      {
+        "version": "1.1.2",
+        "date": "2026-12-26",
+        "changes": [
+          "Skins déblocable et équipable",
+          "Nouvel onglet Skins",
+          "Nouveaux badges Occulte",
+          "Correction du déblocage des badges"
+        ]
+      },
+      {
+        "version": "1.1.1 #2",
+        "date": "2026-12-22",
+        "changes": [
+          "nouveaux cosmétiques",
+          "nouvelles icônes",
+          "prochainement : skins d'armes en jeu"
+        ]
+      },
+      {
+        "version": "1.1.1 #1",
+        "date": "2026-12-18",
+        "changes": [
+          "nouveaux cosmétiques",
+          "nouvelles icônes"
+        ]
+      },
+      {
+        "version": "1.1.1",
+        "date": "2026-12-16",
+        "changes": [
+          "mise à jour obligatoire détectable",
+          "onglet de téléchargement intégré",
+          "moins de bug"
+        ]
+      },
+      {
+        "version": "1.1.0",
+        "date": "2026-12-16",
+        "changes": [
+          "Comptes Occulte, profil, titres, badges et déco",
+          "Amis, recherche et signalements"
+        ]
+      }
+    ]
+  },
+  "packs": [
+    {
+      "id": "ange_demon",
+      "name": "Ange et démon",
+      "price": "2,50 €"
+    }
+  ],
   "games": [
     {
       "id": "Game Comming Soon",
-      "name": "Game Comming Soon",
+      "name": "Game Coming Soon",
       "exe": "GameCommingSoon.exe",
       "video": "https://github.com/Thithitops/occulte-launcher-data/releases/download/CommingSoon/CommingSoon.mp4",
       "versions": [
