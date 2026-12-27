@@ -1,10 +1,18 @@
 {
   "server": "https://thithitops.pythonanywhere.com/",
   "launcher": {
-    "version": "1.1.2",
-    "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.2/Occulte-Setup.exe",
-    "sha256": "89ebcf37d5fc032071ba15586c578235b1f617933ee6086e844b2d54beb181cd",
+    "version": "1.1.3",
+    "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.3/Occulte-Setup.exe",
+    "sha256": "5a272c87ead9986bee296b928942db2b3f735d442903c7c2aaf483d3042104d6",
     "notes": [
+      {
+        "version": "1.1.3",
+        "date": "2026-12-26",
+        "changes": [
+          "Bouton Fermer en haut des nouveautés (plus pratique)",
+          "Images des skins couteau et potion"
+        ]
+      },
       {
         "version": "1.1.2",
         "date": "2026-12-26",
