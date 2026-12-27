@@ -1,1 +1,3 @@
-une seul suppression entrainera de très lourde sentence !
+une seul suppression entrainera des sentences !
+se n'est pas si grave après test de loulou : le launcher détecte quand même une mise à jour à faire.
+mais nous n'accepterons aucune suppression car nous ne savons pas quel bug le launcher pourrais avoir dans l'avenir si par malleur un joueur est dans une mauvaise vertion
