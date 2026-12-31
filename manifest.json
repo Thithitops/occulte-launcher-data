@@ -1,10 +1,20 @@
 {
   "server": "https://thithitops.pythonanywhere.com/",
   "launcher": {
-    "version": "1.1.3.1",
-    "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.1.3.1/Occulte-Setup.exe",
-    "sha256": "fed668ea0a4450b14a949e54bceafe8e82a35c409d7f291d10e19ceee12783aa",
+    "version": "1.2.0",
+    "url": "https://github.com/Thithitops/occulte-launcher-data/releases/download/launcher-1.2.0/Occulte-Setup.exe",
+    "sha256": "3353d30612729f0c73647a66798a57e53440c740faee885981f22a542b626162",
     "notes": [
+      {
+        "version": "1.2.0",
+        "date": "2026-12-31",
+        "changes": [
+          "Nouveau menu Paramètres",
+          "Son des trailers avec volume réglable",
+          "Luminosité, pause et animation de démarrage réglables",
+          "nouveau jeu ?"
+        ]
+      },
       {
         "version": "1.1.3 #1",
         "date": "2026-12-27",
@@ -103,7 +113,7 @@
       ]
     }
   ],
-    "skins": {
+  "skins": {
     "katana_angelique": "0.5.0",
     "lame_du_neant": "0.5.0",
     "lame_du_neant_chrome": "0.5.0",
